@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0, 0, 0, 0.8);
+  position: sticky;
+  top: 0;
+} 
+
+i{
+  margin-right: 10px;
+  color: rgb(116, 22, 203);
+}
+
+.logo {
+  font-family: "Cinzel Decorative", cursive;
+  letter-spacing: 2px;
+  font-size:30px;
+  font-weight: 700;
+  color: #ff4655;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff4655;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  background: #ff4655;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #fc0418;
+} 
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+  
+}
+
+.hero::before {
+  content: "12";
+  position:absolute;
+
+  width: 100%;
+  height: 100%;
+  background: url('hq120.jpg') no-repeat center center/cover;
+  filter: blur(3px);
+  z-index: -1; /* image peeche chali jaye */
+  transform:skewY(12deg);
+}
+
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+ 
+ 
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+ 
+  
+}
+
+.btn-primary {
+  background: #ff4655;
+}
+
+.btn-outline {
+  
+
+  background: #ff4655;
+  color: #fff;
+}
+
+
+/* Movies Section */
+.movies {
+  padding: 60px;
+  text-align: center;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+} 
+
+.movie-card {
+  background: #111;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+} 
+
+ .movie-card:hover {
+  transform: scale(1.05);
+} 
+
+ .movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+} 
+
+.movie-card p {
+  padding: 10px;
+  font-weight: 500;
+}
+
+/* Plans Section */
+.plans {
+  padding: 60px;
+  background: #111;
+  text-align: center;
+}
+
+.plan-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.plan-card {
+  background: #1a1a1a;
+  border-radius: 10px;
+  padding: 30px;
+  width: 280px;
+  transition: transform 0.3s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-20px);
+  border: 2px solid #ff4655;
+}
+
+.plan-card h3 {
+  color: #ff4655;
+  margin-bottom: 10px;
+}
+
+.plan-card p {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.plan-card ul {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.plan-card li {
+  margin: 8px 0;
+}
+
+
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+  color: #777;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .plan-container {
+    flex-direction: column;
+  }
+}
